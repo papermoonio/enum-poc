@@ -1,0 +1,21 @@
+{
+  "name": "enum-boundary-poc",
+  "version": "1.0.0",
+  "description": "POC to test enum boundary behavior on Hardhat vs Revive",
+  "scripts": {
+    "test": "hardhat test",
+    "test:hardhat": "hardhat test --network hardhat",
+    "test:local": "hardhat test --network local",
+    "compile": "hardhat compile"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.0.0",
+    "@nomicfoundation/hardhat-ethers": "^3.0.0",
+    "@nomicfoundation/hardhat-network-helpers": "^1.0.0",
+    "@types/chai": "^4.3.0",
+    "@types/mocha": "^10.0.0",
+    "chai": "^4.3.0",
+    "ethers": "^6.4.0",
+    "hardhat": "^2.19.0"
+  }
+}
